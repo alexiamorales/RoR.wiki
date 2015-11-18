@@ -1,2 +1,4 @@
-# Crear Proyecto
+### Crear Proyecto
  `rails new NombreProyecto`
+
+ `bundle install`
