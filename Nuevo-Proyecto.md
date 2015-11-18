@@ -1,2 +1,2 @@
 # Crear Proyecto
- 'rails new NombreProyecto
+ `rails new NombreProyecto`
